@@ -26,7 +26,7 @@ Actuellement étudiante à 42 Le Havre, j'aime découvrir et apprendre à maîtr
 
 <table align="center">
   <tr>
-    <td align="center"><strong>15</strong><br>Projets 42</td>
+    <td align="center"><strong>16</strong><br>Projets 42</td>
     <td align="center"><strong>3</strong><br>Projets BUT</td>
     <td align="center"><strong>13</strong><br>Technologies explorées</td>
   </tr>
