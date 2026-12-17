@@ -33,7 +33,7 @@ Actuellement étudiante à 42 Le Havre, j'aime découvrir et apprendre à maîtr
 </table>
 
 <details>
-<summary><h3 style="display: inline;">Cursus 42 · 15 projets</h3></summary>
+<summary><h3 style="display: inline;">Cursus 42 · 16 projets</h3></summary>
 
 <div align="center">
 <h4>🏛️ Ancien tronc commun (avant décembre 2025)</h4>
@@ -61,6 +61,7 @@ Actuellement étudiante à 42 Le Havre, j'aime découvrir et apprendre à maîtr
 | <img src="assets/net_Practice.png" width="40"> | **[NetPractice](https://github.com/alizealebaron/netPractice)** | Configuration d'un petit réseau. | `Réseau` |
 | <img src="assets/tap.png" width="40"> | **[The_Answer_Protocol](https://github.com/alizealebaron/the_answer_protocol)** | Une aventure textuelle dans un univers partagé. | `Go` |
 | <img src="assets/inception.png" width="40"> | **[Inception](https://github.com/alizealebaron/inception)** | Apprendre à utiliser Docker. | `Docker` |
+| <img src="assets/trans.png" width="40"> | **[Transcendence](https://github.com/alizealebaron/transcendence)** | Refaire un site de combats pokémon. | `JS`, `Docker` |
 </div>
 </details>
 
